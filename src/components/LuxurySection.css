@@ -1,0 +1,97 @@
+.luxury-section {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 100px 0;
+    margin: 60px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.luxury-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.luxury-text {
+    flex: 1;
+}
+
+.luxury-badge {
+    color: #D4AF37;
+    /* Gold */
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.luxury-title {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.luxury-desc {
+    font-size: 1.1rem;
+    color: #999;
+    margin-bottom: 40px;
+    max-width: 400px;
+}
+
+.luxury-btn {
+    border-color: var(--color-white);
+    color: var(--color-white);
+    padding: 12px 30px;
+}
+
+.luxury-btn:hover {
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+.luxury-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.luxury-card {
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    /* Circle aspect */
+    animation: rotate 20s linear infinite;
+}
+
+.luxury-card img {
+    width: 80%;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .luxury-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .luxury-desc {
+        margin: 0 auto 40px;
+    }
+}

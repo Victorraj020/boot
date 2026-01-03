@@ -1,0 +1,49 @@
+.brands-marquee-section {
+    padding: 40px 0;
+    background-color: var(--color-white);
+    border-top: 1px solid var(--color-grey-border);
+    border-bottom: 1px solid var(--color-grey-border);
+    overflow: hidden;
+}
+
+.brands-title {
+    text-align: center;
+    color: var(--color-grey-text);
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.brands-marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.brands-track {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+}
+
+.brand-item {
+    font-size: 3rem;
+    margin: 0 40px;
+    color: var(--color-grey-border);
+    /* Subtle look */
+    font-weight: 400;
+    transition: color 0.3s;
+    cursor: default;
+}
+
+.brand-item:hover {
+    color: var(--color-black);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}

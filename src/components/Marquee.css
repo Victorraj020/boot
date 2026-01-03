@@ -1,0 +1,25 @@
+.marquee-container {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 8px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.marquee-content {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
